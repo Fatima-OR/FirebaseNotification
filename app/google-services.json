@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47497455081",
+    "project_id": "notification-679e1",
+    "storage_bucket": "notification-679e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47497455081:android:f5c70da66f74755776d778",
+        "android_client_info": {
+          "package_name": "com.example.notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDu9SD8U4gMXwrWXZBSQLe45gMaWRCCdx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
